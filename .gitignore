@@ -1,0 +1,13 @@
+ffmpeg.exe
+audio
+venv
+.venv
+.idea
+.vscode
+Flaskoutput.log
+input.mp4
+nohup.out
+output.log
+outputFlask.log
+project.zip
+test.py
