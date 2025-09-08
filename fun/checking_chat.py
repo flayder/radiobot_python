@@ -3,10 +3,6 @@ from aiogram import Bot
 from create_bot import bot
 import asyncio
 
-# TOKEN = "6619074353:AAEF_zpBdHXmRRvCoth4CYB_qTPNlmB1dzg"
-
-# bot = Bot(TOKEN)
-
 async def is_bot_admin(chat_user_name: str):
     result = False
     try:
